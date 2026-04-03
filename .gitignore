@@ -1,0 +1,14 @@
+# 模型文件（太大）
+models/
+data/papers/
+data/faiss.index
+data/chunks.json
+
+# Python缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 临时文件
+*.tmp
+*.log
