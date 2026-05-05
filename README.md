@@ -10,7 +10,7 @@
 
 **An intelligent academic paper Q&A system combining QLoRA fine-tuning and Retrieval-Augmented Generation**
 
-[Demo](#demo) • [Architecture](#architecture) • [Dataset](#dataset) • [Training](#training) • [Quick Start](#quick-start)
+[Demo](#demo) • [Architecture](#architecture) • [Dataset](#dataset) • [Training](#training) • [Product PRD](docs/PaperMind_PRD.md) • [Quick Start](#quick-start)
 
 </div>
 
